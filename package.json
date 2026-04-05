@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://harooka-rgb.github.io/Category-card/",
+  "homepage": "https://harooka-rgb.github.io/osh-bazar/",
 
   "scripts": {
     "dev": "vite",
