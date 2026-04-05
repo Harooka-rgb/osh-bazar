@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/osh-bazar/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ош базары — онлайн витрина южного рынка Кыргызстана"
+    />
+    <title>Ош Базар</title>
+    <script>
+      try {
+        var th = localStorage.getItem('osh_bazaar_theme')
+        if (th === 'light') document.documentElement.classList.remove('dark')
+        else document.documentElement.classList.add('dark')
+      } catch (_) {}
+    </script>
+    <style>
+      @keyframes page-enter {
+        from {
+          opacity: 0;
+          transform: translateY(14px) scale(0.992);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+
+      @keyframes shimmer {
+        0% {
+          background-position: -200% 0;
+        }
+        100% {
+          background-position: 200% 0;
+        }
+      }
+
+      @keyframes lang-pop {
+        0% {
+          transform: scale(0.92);
+          opacity: 0.5;
+        }
+        60% {
+          transform: scale(1.04);
+          opacity: 1;
+        }
+        100% {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+
+      @keyframes float-soft {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-6px);
+        }
+      }
+
+      .page-enter {
+        animation: page-enter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+
+      .skeleton-shimmer {
+        background: linear-gradient(
+          90deg,
+          rgba(148, 163, 184, 0.12) 0%,
+          rgba(148, 163, 184, 0.28) 50%,
+          rgba(148, 163, 184, 0.12) 100%
+        );
+        background-size: 200% 100%;
+        animation: shimmer 1.4s ease-in-out infinite;
+      }
+
+      .dark .skeleton-shimmer {
+        background: linear-gradient(
+          90deg,
+          rgba(148, 163, 184, 0.06) 0%,
+          rgba(148, 163, 184, 0.14) 50%,
+          rgba(148, 163, 184, 0.06) 100%
+        );
+        background-size: 200% 100%;
+      }
+
+      .lang-animate {
+        animation: lang-pop 0.38s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+      }
+
+      .hero-float {
+        animation: float-soft 5s ease-in-out infinite;
+      }
+    </style>
+    <script type="module" crossorigin src="/osh-bazar/assets/index-D5mr1uFk.js"></script>
+    <link rel="stylesheet" crossorigin href="/osh-bazar/assets/index-DyHYWFhx.css">
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+  </body>
+</html>
